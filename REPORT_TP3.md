@@ -10,7 +10,7 @@ Instructor: Ismail Lachheb
 - Student B: Completed solo (N/A) — Cycle 2 Tests (RED) & Cycle 1 Logic (GREEN)
 - Student C: Completed solo (N/A) — Cycle 3 Tests (RED) & Cycle 2 Logic (GREEN)
 - Team / Group ID: Solo submission (TP 3)
-- Team GitHub Repository: https://github.com/vaibhavnai/campuspay
+- Team GitHub Repository: https://github.com/naivaibhav27/campuspay
 
 ## Part 1: Scaffolding, PyTest Setup & Fixture Architecture
 
